@@ -1,0 +1,108 @@
+/* Main styles */
+.main {
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+/* Card styles */
+div[data-testid="stMetricValue"] {
+    background-color: #f0f2f6;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+/* Button styles */
+.stButton > button {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.stButton > button:hover {
+    background-color: #2980b9;
+}
+
+/* Form styles */
+div[data-testid="stForm"] {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+}
+
+/* Table styles */
+div[data-testid="stDataFrame"] {
+    background-color: white;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+/* Chart styles */
+div[data-testid="stFigure"] {
+    background-color: white;
+    border-radius: 5px;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+/* Tab styles */
+.streamlit-tabs > div > div > div > button {
+    background-color: #f0f2f6;
+    border: none;
+    border-radius: 5px 5px 0 0;
+    padding: 10px 20px;
+    font-weight: bold;
+}
+
+.streamlit-tabs > div > div > div > button:hover {
+    background-color: #e0e2e6;
+}
+
+.streamlit-tabs > div > div > div > button[data-selected="true"] {
+    background-color: #3498db;
+    color: white;
+}
+
+/* Sidebar styles */
+.css-1d391kg {
+    background-color: #f8f9fa;
+    padding-top: 20px;
+}
+
+/* Expander styles */
+div[data-testid="stExpander"] {
+    background-color: #f9f9f9;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+div[data-testid="stExpanderHeader"] {
+    background-color: #3498db;
+    color: white;
+    padding: 10px;
+    border-radius: 5px 5px 0 0;
+    font-weight: bold;
+}
+
+/* Success message */
+div[data-testid="stToast"] {
+    background-color: #2ecc71;
+    color: white;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+/* Error message */
+div[data-testid="stException"] {
+    background-color: #e74c3c;
+    color: white;
+    border-radius: 5px;
+    padding: 10px;
+}
